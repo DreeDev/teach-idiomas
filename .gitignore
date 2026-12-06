@@ -1,0 +1,25 @@
+# Ambientes virtuais
+venv/
+.venv/
+env/
+
+# Cache e arquivos compilados Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Empacotamento (PyInstaller)
+build/
+dist/
+*.spec
+
+# Backups e arquivos temporários
+backup_*.zip
+*.mp3
+*.log
+.DS_Store
+Thumbs.db
+
+# Configurações e chaves locais
+.env
+config.json
